@@ -1,0 +1,430 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family:'Poppins' ;
+    background-color: #020617;
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Ini Bagian Header */
+header {
+    background-color: #020617;
+    position: sticky;
+    border-bottom: #1a202c solid 1px;
+    height: 60px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    color: #9CA3AF;
+    align-items: center;
+    margin-top: 20px;
+    font-size: small;
+}
+
+.hero-tittle {
+    font-weight: bold;
+    font-size: larger;
+    margin-top: 20px;
+}
+
+.hero-tittle2 {
+    color: #EAB308;
+    font-weight: bold;
+    font-size: larger;
+    margin-top: 20px;
+}
+
+.pembungkus {
+    margin-top: auto;
+}
+
+
+/* Main */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    max-width: 100%;
+    align-items: center;
+    height: 100vh;
+}
+
+.hero-text {
+    flex-basis: 60%;
+}
+
+.hero-foto {
+    flex-basis: 40%;
+    margin-top: -80px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.judul {
+    font-size: 2.5rem;
+}
+
+.tulis {
+    font-size: medium;
+    width: 600px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.tombol {
+    background-color: yellow;
+    color: #020617;
+    border-radius: 15px;
+    height: 40px;
+    width: 120px;
+    font-size: smaller;
+}
+
+/* About */
+.hero2 {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    max-width: 100%;
+    align-items: center;
+    height: 100vh;
+}
+
+.hero-text2 {
+    flex-basis: 50%;
+}
+
+.hero-foto2 {
+    flex-basis: 30%;
+    margin-top: -80px;
+}
+
+.judul2 {
+    font-size: 2.5rem;
+}
+
+.text2 {
+    font-size: medium;
+    width: 600px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Hobby */
+.hero3 {
+    background-color: #111827;
+    height: 75vh;
+    width: 87%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pembungkus1 {
+    padding-top: 50px;
+    text-align: center;
+    flex-basis: 50%;
+}
+
+.judul3 {
+    margin-bottom: 20px;
+    font-size: xx-large;
+}
+
+.text3 {
+    font-size: medium;
+    width: 1200px;
+}
+
+.fa-solid {
+    color: orange;
+    margin: auto;
+    font-size: larger;
+}
+
+.hobby {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 1200px;
+    flex-basis: 50%;
+    gap: 100px;
+}
+
+.hangout {
+    flex-basis: 20%;
+    background-color: #020617;
+    width: 50px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h1hangout {
+    font-size: medium;
+    text-align: center;
+
+}
+
+.phangout {
+    text-align: center;
+    font-size: x-small;
+    width: 200px;
+    margin: auto;
+}
+
+.fa-solid .fa-mug-saucer {
+    color: orange;
+    margin: auto;
+    font-size: larger;
+}
+
+.fa-solid .fa-square-binary {
+    color: orange;
+    margin: auto;
+    font-size: larger;
+}
+
+.programer {
+    flex-basis: 20%;
+    background-color: #020617;
+    width: 50px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h1programer {
+    font-size: medium;
+    text-align: center;
+
+}
+
+.pprogramer {
+    text-align: center;
+    font-size: x-small;
+    width: 200px;
+    margin: auto;
+}
+
+
+.karate {
+    flex-basis: 20%;
+    background-color: #020617;
+    width: 50px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h1karate {
+    font-size: medium;
+    text-align: center;
+
+}
+
+.pkarate {
+    text-align: center;
+    font-size: x-small;
+    width: 200px;
+    margin: auto;
+}
+
+/* Historycal */
+.hero4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.judul4 {
+    margin-bottom: 20px;
+    font-size: xx-large;
+    margin-top: 120px;
+}
+
+.text4 {
+    font-size: medium;
+    width: 1330px;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+/* Experiences */
+.hero5 {
+    background-color: #111827;
+    height: 55vh;
+    width: 87%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.pembungkus2 {
+    padding-top: 50px;
+    text-align: center;
+    flex-basis: 50%;
+}
+
+.judul4 {
+    margin-bottom: 20px;
+    font-size: xx-large;
+}
+
+.text5 {
+    font-size: medium;
+    width: 1100px;
+}
+
+.myexperiences {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 1200px;
+    flex-basis: 50%;
+    gap: 100px;
+    flex-direction: row;
+}
+
+.tahun1 {
+    flex-basis: 30%;
+    background-color: #020617;
+    width: 50px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h1tahun1 {
+    font-size: medium;
+    text-align: center;
+}
+
+.tahun {
+    text-align: center;
+    font-size: x-small;
+    width: 200px;
+    margin: auto;
+}
+
+.tahun2 {
+    flex-basis: 30%;
+    background-color: #020617;
+    width: 50px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.h1tahun2 {
+    font-size: medium;
+    text-align: center;
+}
+
+.tahunn {
+    text-align: center;
+    font-size: x-small;
+    width: 200px;
+    margin: auto;
+}
+
+/* Contact */
+.contact { 
+    padding: 80px 10%;
+
+
+}
+.contact-content {
+    display: flex;
+    justify-content: start;
+    gap: 3rem;
+    margin-top: 40px;
+}
+.contact-info, .contact-form {
+    flex-basis: 50%;
+    place-items: start;
+}
+.contact-info p {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.contact-info i {
+    color: #facc15;
+    font-size: 1.2rem;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #1a202c;
+    color: #ffffff;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #facc15;
+    color: #0a101e;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+
